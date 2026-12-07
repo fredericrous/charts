@@ -14,7 +14,7 @@ helm repo update
 | Chart | Version | App Version | Description |
 |-------|---------|-------------|-------------|
 | [authelia-oidc-operator](charts/authelia-oidc-operator/) | 0.1.31 | 0.1.31 | A Kubernetes operator that manages OIDC client configurations for Authelia |
-| [duro-app](charts/duro-app/) | 1.70.0 | 1.70.0 | A household management dashboard with invite system |
+| [duro-app](charts/duro-app/) | 1.71.0 | 1.71.0 | A household management dashboard with invite system |
 | [cluster-vision](charts/cluster-vision/) | 0.26.0 | 0.26.0 | Auto-generated infrastructure diagrams from live Kubernetes state |
 | [homelab-preview-operator](charts/homelab-preview-operator/) | 0.11.1 | 0.11.1 | A Kubernetes operator that automatically configures preview environments for applications |
 | [vault-transit-unseal-operator](charts/vault-transit-unseal-operator/) | 2.8.0 | 2.8.0 | A Kubernetes operator that automatically manages HashiCorp Vault initialization and unsealing using transit unseal |
