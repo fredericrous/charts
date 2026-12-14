@@ -13,7 +13,7 @@ helm repo update
 
 | Chart | Version | App Version | Description |
 |-------|---------|-------------|-------------|
-| [homelab-preview-operator](charts/homelab-preview-operator/) | 0.12.0 | 0.12.0 | A Kubernetes operator that automatically configures preview environments for applications |
+| [homelab-preview-operator](charts/homelab-preview-operator/) | 0.13.0 | 0.13.0 | A Kubernetes operator that automatically configures preview environments for applications |
 | [duro-operator](charts/duro-operator/) | 0.3.0 | 0.3.0 | A Kubernetes operator that manages DashboardApp resources for the Duro dashboard |
 | [duro-app](charts/duro-app/) | 1.73.3 | 1.73.3 | A household management dashboard with invite system |
 | [authelia-oidc-operator](charts/authelia-oidc-operator/) | 0.1.31 | 0.1.31 | A Kubernetes operator that manages OIDC client configurations for Authelia |
